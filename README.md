@@ -37,3 +37,20 @@ Using Active Directory Users and Computers, I created four OUs to replicate an e
 The purpose of using these different OUs is to organize user accounts based on their department and role. This allows for granular control over different permissions and group policies for each specific OU.
 
 <img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/7442f4c5-8ef3-4f25-99f2-8c51c3a40a54" />
+
+
+## Step 6: Creating and Managing Groups
+
+Using Active Directory Users and Computers, I created a Global Security Group within each of my four OUs.
+
+- Managers SG
+- HR SG
+- Employees SG
+- IT SG
+
+I chose these specific security groups to make permission management easier. Instead of assigning permissions to each user individually, administrators can assign permissions to a security group and add users to the appropriate group based on their role within the organization. I chose the Global group scope because all users in my lab environment belong to the same domain. I also verified the creation of all four groups using the advanced search feature by filtering for group names ending in "SG".
+
+<img width="517" height="513" alt="image" src="https://github.com/user-attachments/assets/8b4f7909-17f1-47ae-a647-52e38a898189" />
+<img width="400" height="455" alt="image" src="https://github.com/user-attachments/assets/8cc9df2d-78d2-4cfe-baf8-b95203d626b2" />
+
+
