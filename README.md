@@ -54,3 +54,22 @@ I chose these specific security groups to make permission management easier. Ins
 <img width="400" height="455" alt="image" src="https://github.com/user-attachments/assets/8cc9df2d-78d2-4cfe-baf8-b95203d626b2" />
 
 
+## Step 7: Creating User Accounts and Assigning Group Memberships
+
+Using Active Directory Users and Computers , I created four user accounts, one within each of my organizational units. After creating the accounts, I assigned each user to their corresponding security group using the Members tab within the group's properties. These steps were done in order to replicate the employee onboarding process in an IT environment and demonstrate how administrators can organize user accounts and manage access to resources based on an employee's role within an organization.
+
+<img width="517" height="513" alt="image" src="https://github.com/user-attachments/assets/d306bb29-cf54-4539-9a11-b167b5b666df" />
+<img width="411" height="538" alt="image" src="https://github.com/user-attachments/assets/bcc3b62a-ec19-452a-945e-e4bf2ef39fab" />
+
+
+## Step 8: Domain Join and User Authentication
+
+I created a Windows 11 virtual machine in Hyper-V to serve as a client workstation within my AD lab. I also created an internal virtual switch and configured static IP addresses on both the domain controller and client workstation to allow communication between the devices. I configured the client's DNS settings to point to the domain controller and used the "ping" and "nslookup" commands to verify network connectivity and DNS resolution before joining the device to the JayDirectory.local domain. After successfully joining the domain, I logged in using one of the user accounts previously created in Active Directory. I used the "whoami" and "echo %logonserver%" commands to verify the domain user account and authenticating domain controller. This demonstrates my ability to configure network settings, join workstations to an Active Directory domain, and verify successful user authentication.
+
+<img width="1024" height="796" alt="image" src="https://github.com/user-attachments/assets/65b6bcb9-02ac-4386-891c-42ed682e786e" />
+<img width="1028" height="868" alt="image" src="https://github.com/user-attachments/assets/40ed9922-1e64-4a32-9f66-41bb2d6915b3" />
+
+
+## Conclusion
+
+Throughout this lab, I gained hands-on experience with configuring and managing an Active Directory environment using Windows Server and Hyper-V. This included configuring a domain controller, managing organizational units, creating user accounts and security groups, configuring network and DNS settings, and joining a Windows workstation to the domain. I was also able to verify successful communication between the devices and authenticate using a domain user account. This lab allowed me to further develop my understanding of Active Directory and how it is used to manage users and computers within an organization.
